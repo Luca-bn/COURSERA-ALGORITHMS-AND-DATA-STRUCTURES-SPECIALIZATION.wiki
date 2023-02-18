@@ -1,4 +1,4 @@
-<h1>Argomenti trattati durante il corso "Algorithms and data structures specialization (coursera)"</h1>
+<h1>Principali argomenti trattati durante il corso "Algorithms and data structures specialization (coursera)"</h1>
 <ul>
    <li>
       <h2>Algorithmic Toolbox</h2>
@@ -14,9 +14,9 @@
    <li>
       <h2>Data structures</h2>
       <ul>
-         <li>Strutture dati "basiche"</li>
+         <li>Basi di Strutture dati</li>
          <li>Dynamic Arrays</li>
-         <li>analisi di ammortizzazione (Amortized analysis)</li>
+         <li>Analisi di ammortizzazione (Amortized analysis)</li>
          <li>Heaps e Priority Queue</li>
          <li>Disjoined Sets</li>
          <li>Hashing</li>
@@ -36,11 +36,31 @@
    </li>
    <li>
       <h2>String algorithms</h2>
+      <ul>
+         <li>Trie data structure</li>
+         <li>Suffix Trie</li>
+         <li>Burrow-Wheeler Transform</li>
+         <li>Suffix Array / Partial Suffix Array</li>
+         <li>Knuth-Morris-Pratt algorithm</li>
+         <li>Advanced Suffix Array e Suffix Tree</li>
+      </ul>
    </li>
    <li>
       <h2>Advanced algorithms and complexity</h2>
+      <ul>
+         <li>Network flow problems</li>
+         <li>Linear programming</li>
+         <li>NP-complete problems</li>
+         <li>Approcci per la risoluzione di NP-complete problems</li>
+         <li>Approcci per trovare l'item più ricorrente in un data stream</li>
+      </ul>
    </li>
    <li>
       <h2>Genome assembly</h2>
+      <ul>
+         <li>Overlap graph</li>
+         <li>De Bruijn graph e teorema di Euler</li>
+         <li>Real data Genome assembly</li>
+      </ul>
    </li>
 </ul>
