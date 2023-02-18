@@ -42,8 +42,8 @@ Di seguito vengono esposte alcune tipologie di classificazione:
 <li><b>Esatti o per approssimazione:</b> Per esatti si intendono quegli algoritmi capaci di trovare una soluzione ottimale per ogni tipologia di problema. Per tutti quei problemi per i quali invece non è possibile trovare una soluzione ottimale, si utilizzano gli algoritmi per approssimazione. Un esempio in questo caso sono i problemi NP-complete, per i quali non esistono algoritmi esatti e quindi si utilizzano algoritmi per approssimazione.</li>
 <li><b>Seriali / paralleli / distribuiti:</b> Negli algoritmi seriali, ogni istruzione è eseguita in modo sequenziale, mentre in quelli paralleli il problema viene suddiviso in sotto-problemi ed eseguito in modo parallelo appunto. Se un algoritmo parallelo è distribuito su macchine differenti, questo viene definito distribuito.</li>
 </ol>
-<h3>Classificazione per metodo di Design</h3>
-Per metodo di design si intendono gli approcci <b>Greedy, Divide and conquer, Dynamic Programming, Linear Programming, Reduction</b> etc..
+<h3>Classificazione per tipologia</h3>
+Per tipologia si intendono gli approcci <b>Greedy, Divide and conquer, Dynamic Programming, Linear Programming, Reduction</b> etc..
 <br/><b>NB:</b> questi argomenti non vengono approfonditi in questa sezione, ma sono trattati in altre pagine apposite.
 <h3>Classificazione per metodologia di progettazione</h3>
 Esistono principalmente 2 tipologie in questo caso:
