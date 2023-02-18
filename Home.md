@@ -1,5 +1,5 @@
 <h1>Argomenti trattati durante il corso "Algorithms and data structures specialization (coursera)"</h1>
-<ol>
+<ul>
    <li>
       <h2>Algorithmic Toolbox</h2>
    </li>
@@ -18,4 +18,4 @@
    <li>
       <h2>Genome assembly</h2>
    </li>
-</ol>
+</ul>
