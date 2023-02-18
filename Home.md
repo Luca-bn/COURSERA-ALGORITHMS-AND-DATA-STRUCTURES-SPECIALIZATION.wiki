@@ -5,7 +5,7 @@
       <ul>
          <li>Come implementare un algoritmo</li>
          <li>Testing e stress testing</li>
-         <li>Stimare il running time di un algoritmo</li>
+         <li>Time and Space complexity</li>
          <li>Greedy Algorithms</li>
          <li>Divide-and-conquer Algorithms</li>
          <li>Dynamic Programming Algorithms</li>
