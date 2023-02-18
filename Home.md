@@ -2,6 +2,14 @@
 <ul>
    <li>
       <h2>Algorithmic Toolbox</h2>
+      <ul>
+         <li>Come implementare un algoritmo</li>
+         <li>Testing e stress testing</li>
+         <li>Stimare il running time di un algoritmo</li>
+         <li>Greedy Algorithms</li>
+         <li>Divide-and-conquer Algorithms</li>
+         <li>Dynamic Programming Algorithms</li>
+      </ul>
    </li>
    <li>
       <h2>Data structures</h2>
