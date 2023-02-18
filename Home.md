@@ -3,7 +3,7 @@
    <li>
       <h2>Algorithmic Toolbox</h2>
       <ul>
-         <li>Come implementare un algoritmo</li>
+         <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Come-implementare-un-algoritmo">Come implementare un algoritmo</a></li>
          <li>Testing e stress testing</li>
          <li>Time and Space complexity</li>
          <li>Greedy Algorithms</li>
