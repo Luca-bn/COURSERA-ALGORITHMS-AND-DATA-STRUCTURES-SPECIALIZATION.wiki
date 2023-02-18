@@ -13,9 +13,26 @@
    </li>
    <li>
       <h2>Data structures</h2>
+      <ul>
+         <li>Strutture dati "basiche"</li>
+         <li>Dynamic Arrays</li>
+         <li>analisi di ammortizzazione (Amortized analysis)</li>
+         <li>Heaps e Priority Queue</li>
+         <li>Disjoined Sets</li>
+         <li>Hashing</li>
+         <li>Binary Search Trees</li>
+      </ul>
    </li>
    <li>
       <h2>Algorithms on Graphs</h2>
+      <ul>
+         <li>Introduzione ai Grafi</li>
+         <li>Digrafi (Directed graphs) e Ordinamento topologico (Topological sorting)</li>
+         <li>Cammino minimo (Shortest path) in "undirected graphs"</li>
+         <li>Cammino minimo (Shortest path) in "weighted graphs"</li>
+         <li>Spanning trees</li>
+         <li>Advanced Shortest path</li>
+      </ul>
    </li>
    <li>
       <h2>String algorithms</h2>
