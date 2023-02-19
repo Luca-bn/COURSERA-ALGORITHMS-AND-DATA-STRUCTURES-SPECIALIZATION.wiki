@@ -59,4 +59,4 @@ A questo punto si può andare ad affinare l'algoritmo aggiungendo man mano sempr
 L'ultimo step in fase di progettazione consiste nella <b>revisione</b> dell'algoritmo. Qui oltre a verificare che tutto sia corretto (che ad esempio vengano gestiti in modo corretto i "corner cases", vengano rispettati tutti i vincoli etc.), si cerca di analizzare l'algoritmo nel suo insieme, verificando ad esempio, se questo funziona solo per questo specifico problema (e quindi si può provare a renderlo più generico), se ci sono dei punti che risultano poco chiari o particolarmente complessi (e provare quindi a semplificarli) e così via.
 
 <h2>STEP 3: Testare l'algoritmo implementato</h2>
-Una volta implementato l'algoritmo, non resta che testare il suo funzionamento. Per questo step in particolare, si rimanda alla sezione specifica <a href="">Testing e stress testing</a>
+Una volta implementato l'algoritmo, non resta che testare il suo funzionamento. Per questo step in particolare, si rimanda alla sezione specifica <a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Testing-e-stress-testing">Testing e stress testing</a>
