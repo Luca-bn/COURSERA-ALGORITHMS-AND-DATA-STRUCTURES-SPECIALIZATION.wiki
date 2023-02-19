@@ -28,8 +28,19 @@ In questo caso quindi, bisogna realizzare degli input ad hoc e calcolare manualm
 </ol>
 
 <h2>Stress testing</h2>
-Qui entriamo leggermente più nel dettaglio di come effettuare stress test su un algoritmo, in quanto questa tipologia di test saranno una delle più utili tra tutte quelle elencate.<br/>
+Qui entriamo leggermente più nel dettaglio di come effettuare stress test su un algoritmo, in quanto questa tipologia di test potrebbe rivelarsi una delle più utili tra quelle elencate.<br/>
 <b>NB:</b> ovviamente questo non significa ignorare le altre tipologie di test!<br/>
 Un buon modo per effettuare stress test è quello di implementare una versione "nativa" dell'algoritmo (per nativa si intende una versione non particolarmente elaborata o efficiente) che funzioni in modo corretto (produca l'output corretto dato un certo input) e confrontare (a parità di input) l'output fornito dall'algoritmo con quello ottenuto dalla versione nativa.<br/>
 In questo caso quindi, è opportuno andare a generare gli input in modo randomico, passarli all'algoritmo nativo, poi a all'algoritmo implementato e verificare che gli output coincidano.<br/>
 Questo può essere fatto ad esempio inserendo l'intera logica all'interno di un while loop che si ferma solo quando gli output sono differenti ed in questo caso, salvi gli input utilizzati in modo da poter essere poi testati / debuggati singolarmente.
+<br/>
+<br/>
+Volendo fare un esempio, ipotizziamo di aver implementato un algoritmo come il binary search, il quale ricerca un elemento all'interno di un array ordinato in O(logN), che richiede in input un array ordinato di elementi e l'elemento da trovare e restituisce in output l'elemento trovato o NULL in caso non sia presente.<br/>
+Per effettuare degli stress test in questo caso, implementiamo una sua versione nativa (come il linear search) il quale richiede O(N) come runtime per trovare l'elemento in oggetto, che utilizzi gli stessi input del binary search e restituisca lo stesso output.<br/>
+Costruiamo quindi la logica di creazione dell'input (array ed elemento da cercare), passiamo gli input prima ad un algoritmo e successivamente all'altro ed infine confrontiamo i 2 output, il tutto all'interno di un while loop. Il risultato è una cosa del genere:<br/>
+<code>while(true):
+   Item[] items = createRandomItems();
+   Item toFind = getRandomItem();
+   if(naive(items, toFind) != binarySearch(items, item))
+      print(items, toFind);
+      break;</code>
