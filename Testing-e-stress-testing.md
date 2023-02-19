@@ -10,7 +10,7 @@ Per fare un esempio, si può ipotizzare un algoritmo che in un certo step al suo
 <b>Integration testing:</b> Questa tipologia di test consiste nel testare l'intero algoritmo, con ognuno dei componenti o sistemi che interagiscono con quest'ultimo. Lo scopo in questa particolare tipologia di test è assicurarsi che il singolo algoritmo funzioni in modo corretto (e coerente) con il resto del programma (o programmi) di cui fa parte.
 </li>
 <li>
-<b>Functional testing:</b> Qui l'algoritmo viene testato in utilizzando una serie di input ed output ben definiti, al fine di assicurarsi il suo corretto funzionamento.<br/>
+<b>Functional testing:</b> Qui l'algoritmo viene testato utilizzando una serie di input ed output ben definiti, al fine di assicurarsi il suo corretto funzionamento.<br/>
 In questo caso quindi, bisogna realizzare degli input ad hoc e calcolare manualmente l'output (o gli output) che l'algoritmo deve restituire. In questa tipologia di test è bene verificare casi particolari come ad esempio i "corner cases".
 </li>
 <li>
