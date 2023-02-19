@@ -53,9 +53,9 @@ Esistono principalmente 2 tipologie in questo caso:
 </ul>
 Una volta classificato il problema, si può passare alla fase di design, in cui l'obiettivo è quello di definire il comportamento dell'algoritmo ad alto livello. In questa fase, non bisogna specificare dettagli implementativi (ad esempio quali strutture dati utilizzare etc.), ma solo il suo comportamento e gli step da eseguire (ed in quale ordine).
 <br/>
-In questa fase è utile cercare di analizzare la complessità dell'algoritmo in termini di <b>time e space complexity</b> in modo da individuare eventuali punti critici e provare (qualora fosse possibile) a correggerli e/o ottimizzarli.<br/>
+In questa fase è utile cercare di analizzare la complessità dell'algoritmo in termini di <b>time e space complexity</b> in modo da individuare eventuali punti critici e provare (qualora fosse possibile) a correggerli e/o ottimizzarli.<br/><br/>
 A questo punto si può andare ad affinare l'algoritmo aggiungendo man mano sempre più dettagli fino a che l'algoritmo finale non ha preso forma. (anche in questo caso, è opportuno sempre analizzare time e space complexity in modo da scegliere i dettagli implementativi migliori da utilizzare per la casistica in oggetto).
-<br/>
+<br/><br/>
 L'ultimo step in fase di progettazione consiste nella <b>revisione</b> dell'algoritmo. Qui oltre a verificare che tutto sia corretto (che ad esempio vengano gestiti in modo corretto i "corner cases", vengano rispettati tutti i vincoli etc.), si cerca di analizzare l'algoritmo nel suo insieme, verificando ad esempio, se questo funziona solo per questo specifico problema (e quindi si può provare a renderlo più generico), se ci sono dei punti che risultano poco chiari o particolarmente complessi (e provare quindi a semplificarli) e così via.
 
 <h2>STEP 3: Testare l'algoritmo implementato</h2>
