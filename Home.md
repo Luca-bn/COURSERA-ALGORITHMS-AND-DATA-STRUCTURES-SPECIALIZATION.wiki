@@ -8,7 +8,7 @@
          <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Time-and-Space-Complexity">Time and Space complexity</a></li>
          <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Greedy-algorithms">Greedy Algorithms</a></li>
          <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Divide-and-conquer-(DAC)-Algorithms">Divide-and-conquer Algorithms</a></li>
-         <li>Dynamic Programming Algorithms</li>
+         <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Dynamic-Programming-Algorithms">Dynamic Programming Algorithms</a></li>
       </ul>
    </li>
    <li>
