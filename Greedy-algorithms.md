@@ -14,19 +14,19 @@ L'utilizzo di un algoritmo greedy dipende dal tipo di problema che si sta affron
 <br/><br/>
 <ol>
 <li>
-Il problema ammette una soluzione ottimale che può essere costruita gradualmente selezionando le scelte localmente migliori in ogni passo. Questo è il caso, ad esempio, del problema del cammino minimo (shortest path) o del problema dell'albero di copertura minimo (minimum spanning tree).
+<b>Il problema ammette una soluzione ottimale che può essere costruita gradualmente selezionando le scelte localmente migliori in ogni passo</b>. Questo è il caso, ad esempio, del problema del cammino minimo (shortest path) o del problema dell'albero di copertura minimo (minimum spanning tree).
 </li>
 <li>
-Il problema è composto da sotto-problemi indipendenti tra loro, cioè la soluzione ottimale del problema globale può essere ottenuta combinando le soluzioni ottime dei sotto-problemi locali. Questo è il caso, ad esempio, del problema dello zaino (knapsack) o del problema dell'insieme indipendente massimo.
+<b>Il problema è composto da sotto-problemi indipendenti tra loro, cioè la soluzione ottimale del problema globale può essere ottenuta combinando le soluzioni ottime dei sotto-problemi locali</b>. Questo è il caso, ad esempio, del problema dello zaino (knapsack) o del problema dell'insieme indipendente massimo.
 </li>
 <li>
-Il problema presenta una struttura a matrice e richiede la selezione di un sottoinsieme di righe e colonne della matrice tale che il valore totale sia massimo o minimo. Questo è il caso, ad esempio, del problema di assegnamento (assignment problem) o del problema del commesso viaggiatore (traveling salesman problem).
+<b>Il problema presenta una struttura a matrice e richiede la selezione di un sottoinsieme di righe e colonne della matrice tale che il valore totale sia massimo o minimo</b>. Questo è il caso, ad esempio, del problema di assegnamento (assignment problem) o del problema del commesso viaggiatore (traveling salesman problem).
 </li>
 <li>
-Il problema richiede la selezione di un sottoinsieme di elementi con vincoli di cardinalità, cioè bisogna selezionare esattamente k elementi. Questo è il caso, ad esempio, del problema del sottoinsieme di somma massima con cardinalità fissata (fixed-size subset sum problem).
+<b>Il problema richiede la selezione di un sottoinsieme di elementi con vincoli di cardinalità, cioè bisogna selezionare esattamente k elementi</b>. Questo è il caso, ad esempio, del problema del sottoinsieme di somma massima con cardinalità fissata (fixed-size subset sum problem).
 </li>
 <li>
-Il problema richiede la selezione di un sottoinsieme di elementi con vincoli di costo, cioè bisogna selezionare esattamente k elementi con il costo minimo possibile. Questo è il caso, ad esempio, del problema della selezione di elementi con il minimo costo totale.
+<b>Il problema richiede la selezione di un sottoinsieme di elementi con vincoli di costo, cioè bisogna selezionare esattamente k elementi con il costo minimo possibile</b>. Questo è il caso, ad esempio, del problema della selezione di elementi con il minimo costo totale.
 </li>
 </ol>
 <br/>
