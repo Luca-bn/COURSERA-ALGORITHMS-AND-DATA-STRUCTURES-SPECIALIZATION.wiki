@@ -7,7 +7,7 @@
          <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Testing-e-stress-testing">Testing e stress testing</a></li>
          <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Time-and-Space-Complexity">Time and Space complexity</a></li>
          <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Greedy-algorithms">Greedy Algorithms</a></li>
-         <li>Divide-and-conquer Algorithms</li>
+         <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Divide-and-conquer-(DAC)-Algorithms">Divide-and-conquer Algorithms</a></li>
          <li>Dynamic Programming Algorithms</li>
       </ul>
    </li>
