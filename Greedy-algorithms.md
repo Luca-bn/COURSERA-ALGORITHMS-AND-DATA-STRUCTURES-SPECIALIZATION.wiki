@@ -41,7 +41,7 @@ in generale, l'implementazione di un algoritmo greedy prevede i seguenti passagg
 </li><li>
 <b>Definire la funzione obiettivo</b>: l'algoritmo greedy richiede una funzione obiettivo che fornisce una misura della "bontà" di una soluzione. La funzione obiettivo deve essere definita in modo da essere massimizzata o minimizzata, a seconda del problema.
 </li><li>
-<b>Identificare la regola di scelta greedy</b>: l'algoritmo greedy si basa su una regola di scelta che seleziona la soluzione migliore in un dato momento. È importante identificare la regola di scelta in modo da selezionare la soluzione migliore in modo efficiente.
+<b>Identificare la regola di scelta greedy (funzioe euristica)</b>: l'algoritmo greedy si basa su una regola di scelta che seleziona la soluzione migliore in un dato momento. È importante identificare la regola di scelta in modo da selezionare la soluzione migliore in modo efficiente.
 </li><li>
 <b>Implementare l'algoritmo</b>: una volta definita la funzione obiettivo e la regola di scelta greedy, è possibile implementare l'algoritmo. L'algoritmo greedy utilizza un loop che seleziona la soluzione migliore in ogni iterazione, aggiornando la soluzione corrente fino a quando non si raggiunge la soluzione finale.
 </li><li>
