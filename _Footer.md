@@ -1,1 +1,1 @@
-<h3>Glossario e terminologie:</h3>
+<h3>Glossario e terminologie utilizzate:</h3>
