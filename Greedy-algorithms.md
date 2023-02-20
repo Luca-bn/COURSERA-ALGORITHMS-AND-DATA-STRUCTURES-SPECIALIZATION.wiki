@@ -32,6 +32,15 @@ L'utilizzo di un algoritmo greedy dipende dal tipo di problema che si sta affron
 <br/>
 In generale, l'uso di un algoritmo greedy è consigliabile quando è possibile identificare una regola euristica che garantisce la scelta di soluzioni localmente ottimali, e quando la soluzione ottimale del problema globale può essere ottenuta combinando le soluzioni ottime dei sotto-problemi locali. Tuttavia, bisogna sempre considerare se la soluzione ottenuta dall'algoritmo greedy è effettivamente ottima per il problema specifico che si sta affrontando.
 
+<h2>Quando NON utilizzarli</h2>
+<ul>
+<li><b>Quando non esiste una soluzione ottimale locale</b>: se non esiste una soluzione locale ottimale, allora un algoritmo greedy potrebbe non portare a una soluzione complessivamente ottimale.
+</li><li><b>Quando la soluzione ottimale richiede di esplorare tutte le possibilità</b>: se la soluzione ottimale richiede di esplorare tutte le possibilità, allora un algoritmo greedy potrebbe non essere in grado di trovare la soluzione ottimale.
+</li><li><b>Quando l'ordine di scelta delle opzioni è importante</b>: se l'ordine di scelta delle opzioni è importante per la soluzione ottimale, allora un algoritmo greedy potrebbe non essere in grado di trovare la soluzione ottimale.
+</li><li><b>Quando ci sono vincoli complessi sulle scelte</b>: se ci sono vincoli complessi sulle scelte, allora un algoritmo greedy potrebbe non essere in grado di soddisfare tutti i vincoli.
+</li><li><b>Quando la funzione obiettivo non è monotona</b>: se la funzione obiettivo non è monotona, ovvero se l'aggiunta di una nuova scelta non porta sempre a un miglioramento della soluzione, allora un algoritmo greedy potrebbe non essere in grado di trovare la soluzione ottimale.</li>
+</ul>
+
 <h2>Come implementarli</h2>
 in generale, l'implementazione di un algoritmo greedy prevede i seguenti passaggi:
 <br/><br/>
