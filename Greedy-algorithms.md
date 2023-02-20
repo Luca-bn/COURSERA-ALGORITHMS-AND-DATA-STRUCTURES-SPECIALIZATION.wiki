@@ -53,9 +53,9 @@ in generale, l'implementazione di un algoritmo greedy prevede i seguenti passagg
 <li>Problema del cammino minimo (shortest path)
 </li><li>Problema dell'albero di copertura minimo (minimum spanning tree)
 </li><li>Problema dello zaino (knapsack)
-</li><li>Problema dell'insieme indipendente massimo
+</li><li>Problema dell'insieme indipendente massimo (Maximum Independent Set Problem)
 </li><li>Problema di assegnamento (assignment problem)
 </li><li>Problema del commesso viaggiatore (traveling salesman problem)
 </li><li>Problema del sottoinsieme di somma massima (subset sum)
-</li><li>Selezione di elementi con il minimo costo totale</li>
+</li><li>Selezione di elementi con il minimo costo totale (Minimum Cost Selection Problem)</li>
 </ul>
