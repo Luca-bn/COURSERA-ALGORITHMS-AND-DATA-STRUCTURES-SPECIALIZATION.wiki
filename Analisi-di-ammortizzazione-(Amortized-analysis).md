@@ -1,0 +1,1 @@
+<h1>Analisi di ammortizzazione (Amortized analysis)</h1>
