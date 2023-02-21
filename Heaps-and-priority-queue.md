@@ -1,8 +1,9 @@
 <h1>Heap e Priority Queue</h1>
 Una priority queue è una struttura dati che tiene traccia di un insieme di elementi, ciascuno dei quali ha associata una priorità. Gli elementi con priorità più alta vengono gestiti in modo prioritario, cioè vengono estratti o elaborati prima degli elementi con priorità inferiore.
 <br/><br/>
-Un heap è una struttura dati che può essere utilizzata per implementare una priority queue. Un heap è un albero binario completo in cui ogni nodo ha un valore maggiore (o uguale) di qualsiasi valore nei suoi nodi figli. Ci sono due tipi di heap:
+Un heap è una struttura dati che può essere utilizzata per implementare una priority queue. Un heap è un albero binario completo in cui ogni nodo ha un valore maggiore (o uguale) di qualsiasi valore nei suoi nodi figli. <br/><br/>
 
+Ci sono due tipi di heap:
 <ul>
 <li><b>Max heap</b>: in un max heap, ogni nodo ha un valore maggiore o uguale a qualsiasi valore nei suoi nodi figli. In altre parole, il nodo radice ha il valore massimo di tutto l'heap.</li>
 <li><b>Min heap</b>: in un min heap, ogni nodo ha un valore minore o uguale a qualsiasi valore nei suoi nodi figli. In altre parole, il nodo radice ha il valore minimo di tutto l'heap.</li>
@@ -24,7 +25,7 @@ Un heap è una struttura dati che può essere utilizzata per implementare una pr
 </table>
 
 <br/>
-Un heap può essere rappresentato tramite un array, in cui il primo elemento (in posizione 0) è la radice dell'albero, il secondo e il terzo elemento sono i figli del primo nodo, il quarto e il quinto elemento sono i figli del secondo nodo, e così via. Questa rappresentazione garantisce che l'heap sia completo, cioè che tutti i livelli dell'albero siano riempiti con nodi.
+Un heap può essere rappresentato tramite un array, in cui il primo elemento (in posizione 0) è la radice dell'albero, il secondo e il terzo elemento sono i figli del primo nodo, il quarto e il quinto elemento sono i figli del secondo nodo, e così via. <b>Questa rappresentazione garantisce che l'heap sia completo, cioè che tutti i livelli dell'albero siano riempiti con nodi</b>.
 <br/><br/>
 <table>
     <thead>
