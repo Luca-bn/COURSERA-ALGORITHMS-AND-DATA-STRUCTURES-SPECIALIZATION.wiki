@@ -14,7 +14,7 @@
    <li>
       <h2>Data structures</h2>
       <ul>
-         <li>Strutture dati basilari</li>
+         <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Strutture-dati-basilari">Strutture dati basilari</a></li>
          <li>Dynamic Arrays</li>
          <li>Analisi di ammortizzazione (Amortized analysis)</li>
          <li>Heaps e Priority Queue</li>
