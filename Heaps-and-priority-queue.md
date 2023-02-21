@@ -1,10 +1,13 @@
+<h1>Heap e Priority Queue</h1>
 Una priority queue è una struttura dati che tiene traccia di un insieme di elementi, ciascuno dei quali ha associata una priorità. Gli elementi con priorità più alta vengono gestiti in modo prioritario, cioè vengono estratti o elaborati prima degli elementi con priorità inferiore.
-
+<br/><br/>
 Un heap è una struttura dati che può essere utilizzata per implementare una priority queue. Un heap è un albero binario completo in cui ogni nodo ha un valore maggiore (o uguale) di qualsiasi valore nei suoi nodi figli. Ci sono due tipi di heap:
 
-<b>Max heap</b>: in un max heap, ogni nodo ha un valore maggiore o uguale a qualsiasi valore nei suoi nodi figli. In altre parole, il nodo radice ha il valore massimo di tutto l'heap.
-<b>Min heap</b>: in un min heap, ogni nodo ha un valore minore o uguale a qualsiasi valore nei suoi nodi figli. In altre parole, il nodo radice ha il valore minimo di tutto l'heap.
-
+<ul>
+<li><b>Max heap</b>: in un max heap, ogni nodo ha un valore maggiore o uguale a qualsiasi valore nei suoi nodi figli. In altre parole, il nodo radice ha il valore massimo di tutto l'heap.</li>
+<li><b>Min heap</b>: in un min heap, ogni nodo ha un valore minore o uguale a qualsiasi valore nei suoi nodi figli. In altre parole, il nodo radice ha il valore minimo di tutto l'heap.</li>
+</ul>
+<br/>
 <table>
     <thead>
         <tr>
@@ -20,8 +23,9 @@ Un heap è una struttura dati che può essere utilizzata per implementare una pr
     </tbody>
 </table>
 
+<br/>
 Un heap può essere rappresentato tramite un array, in cui il primo elemento (in posizione 0) è la radice dell'albero, il secondo e il terzo elemento sono i figli del primo nodo, il quarto e il quinto elemento sono i figli del secondo nodo, e così via. Questa rappresentazione garantisce che l'heap sia completo, cioè che tutti i livelli dell'albero siano riempiti con nodi.
-
+<br/><br/>
 <table>
     <thead>
         <tr>
@@ -97,4 +101,53 @@ Un heap può essere rappresentato tramite un array, in cui il primo elemento (in
     </tr>
 </table>
 
-Per effettuare l'inserimento di un nuovo elemento in un heap, si aggiunge il nuovo elemento alla fine dell'array e si esegue un'operazione chiamata "bubble up" (o "sift up"), in cui il nuovo elemento viene scambiato con il suo genitore finché il nuovo elemento ha una priorità maggiore del suo genitore. Per estrarre l'elemento con la priorità maggiore, si estrae il nodo radice, si sposta l'ultimo elemento dell'array al posto del nodo radice e si esegue un'operazione chiamata "bubble down" (o "sift down"), in cui il nuovo nodo radice viene scambiato con il figlio con priorità maggiore finché il nuovo nodo radice ha una priorità maggiore di entrambi i suoi figli.
+<br/>
+Per effettuare l'inserimento di un nuovo elemento in un heap, si aggiunge il nuovo elemento alla fine dell'array e si esegue un'operazione chiamata <b>"bubble up" (o "sift up")</b>, in cui il nuovo elemento viene scambiato con il suo genitore finché il nuovo elemento ha una priorità maggiore del suo genitore. Per estrarre l'elemento con la priorità maggiore, si estrae il nodo radice, si sposta l'ultimo elemento dell'array al posto del nodo radice e si esegue un'operazione chiamata <b>"bubble down" (o "sift down")</b>, in cui il nuovo nodo radice viene scambiato con il figlio con priorità maggiore finché il nuovo nodo radice ha una priorità maggiore di entrambi i suoi figli.
+<br/><br/>
+Un'altra implementazione comune di priority queue è la lista ordinata, in cui gli elementi vengono mantenuti in un elenco ordinato in base alla loro priorità. L'inserimento di un nuovo elemento richiede di scorrere l'elenco finché non si raggiunge la posizione in cui l'elemento ha una priorità maggiore di quello precedente e minore di quello successivo. La rimozione dell'elemento con la priorità più alta o più bassa richiede di eliminare il primo o l'ultimo elemento dell'elenco, rispettivamente.<br/>
+In questa sede tuttavia, non entreremo nel dettaglio di questo tipo di implementazione, ma presteremo maggiore attenzione all'implementazione tramite heap.
+<br/><br/>
+Di seguito, viene riportata una tabella con le principali operazioni possibili su una priority queue, con relativo runtime in base all'implementazione:<br/>
+<table>
+  <thead>
+    <tr>
+      <th>Operazione</th>
+      <th>Heap (tempo di esecuzione)</th>
+      <th>Lista ordinata (tempo di esecuzione)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Inserimento di un elemento</td>
+      <td>O(log n)</td>
+      <td>O(n)</td>
+    </tr>
+    <tr>
+      <td>Rimozione dell'elemento con la priorità più alta o più bassa</td>
+      <td>O(log n)</td>
+      <td>O(1) o O(n), a seconda della posizione dell'elemento nella lista</td>
+    </tr>
+    <tr>
+      <td>Lettura dell'elemento con la priorità più alta o più bassa senza rimuoverlo</td>
+      <td>O(1)</td>
+      <td>O(1) o O(n), a seconda della posizione dell'elemento nella lista</td>
+    </tr>
+    <tr>
+      <td>Modifica della priorità di un elemento esistente</td>
+      <td>O(log n)</td>
+      <td>O(n), perché richiede di rimuovere e reinserire l'elemento nella lista ordinata</td>
+    </tr>
+  </tbody>
+</table>
+
+In generale, l'implementazione di heap è più efficiente per le operazioni di inserimento e rimozione dell'elemento con la priorità più alta o più bassa, ma meno efficiente per la modifica della priorità di un elemento esistente. L'implementazione di lista ordinata è più efficiente per la modifica della priorità di un elemento esistente, ma meno efficiente per le operazioni di inserimento e rimozione.
+
+<h2>Mantenere l'heap bilanciato e ordinato</h2>
+
+Per mantenere l'heap di una priority queue ordinato e bilanciato, vengono utilizzati due principali metodi: "heapify up" e "heapify down".
+
+Il metodo <b>"heapify up"</b> viene utilizzato quando viene effettuato un inserimento di un nuovo elemento nell'heap. In pratica, l'algoritmo inserisce il nuovo elemento alla fine dell'heap e poi lo confronta con il suo genitore. Se l'elemento è più grande (o più piccolo, a seconda della politica di priorità) del genitore, viene scambiato con il genitore. Questo processo viene ripetuto finché l'elemento non si trova in una posizione corretta rispetto al suo genitore.
+
+Il metodo <b>"heapify down"</b> viene utilizzato quando viene effettuata la rimozione dell'elemento di massima priorità (o di minima priorità, a seconda della politica di priorità). In pratica, l'algoritmo rimuove l'elemento radice e lo sostituisce con l'ultimo elemento nell'heap. Successivamente, confronta il nuovo elemento radice con i suoi figli e, se necessario, lo scambia con il figlio più grande (o più piccolo, a seconda della politica di priorità). Questo processo viene ripetuto finché l'elemento non si trova in una posizione corretta rispetto ai suoi figli.
+
+In entrambi i casi, il processo di "heapify" richiede un tempo di esecuzione proporzionale all'altezza dell'heap, che è <b>O(log n)</b>, dove n è il numero di elementi nell'heap. Questo è ciò che garantisce l'efficienza dell'implementazione di heap per le operazioni di inserimento e rimozione dell'elemento di massima (o minima) priorità.
