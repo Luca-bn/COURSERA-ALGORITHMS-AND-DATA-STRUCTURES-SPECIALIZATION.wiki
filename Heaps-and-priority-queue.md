@@ -1,11 +1,11 @@
 <table>
     <thead>
         <tr>
-            <td colspan="22"><b>Rappresentazione Max-heap utilizzando un array di dimensione 10</b></td>
+            <td colspan="24"><b>Rappresentazione Max-heap utilizzando un array di dimensione 10</b></td>
         </tr>
     </thead>
     <tr>
-        <td colspan="2"><b>Indice (i)</b></td>
+        <td colspan="4"><b>Indice (i)</b></td>
         <td colspan="2">0</td>
         <td colspan="2">1</td>
         <td colspan="2">2</td>
@@ -18,7 +18,7 @@
         <td colspan="2">9</td>
     </tr>
     <tr>
-        <td colspan="2"><b>Valore in array</b></td>
+        <td colspan="4"><b>Valore in array</b></td>
         <td colspan="2">42</td>
         <td colspan="2">29</td>
         <td colspan="2">18</td>
@@ -31,7 +31,7 @@
         <td colspan="2">-</td>
     </tr>
     <tr>
-        <td colspan="2"><b>Parent [(i - 1) / 2]</b></td>
+        <td colspan="4"><b>Parent [(i - 1) / 2]</b></td>
         <td colspan="2">-</td>
         <td colspan="2">42</td>
         <td colspan="2">42</td>
@@ -44,8 +44,8 @@
         <td colspan="2">-</td>
     </tr>
     <tr>
-        <td><b>left child [2i + 1]</b></td>
-        <td><b>right child [2i + 2]</b></td>
+        <td colspan="2"><b>left child [2i + 1]</b></td>
+        <td colspan="2"><b>right child [2i + 2]</b></td>
         <td>29</td>
         <td>18</td>
         <td>14</td>
