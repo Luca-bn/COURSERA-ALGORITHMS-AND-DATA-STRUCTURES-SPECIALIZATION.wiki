@@ -7,16 +7,16 @@
     </thead>
     <tr>
         <td colspan="2"><b>Indice (i)</b></td>
-        <td colspan="2">0</td>
-        <td colspan="2">1</td>
-        <td colspan="2">2</td>
-        <td colspan="2">3</td>
-        <td colspan="2">4</td>
-        <td colspan="2">5</td>
-        <td colspan="2">6</td>
-        <td colspan="2">7</td>
-        <td colspan="2">8</td>
-        <td colspan="2">9</td>
+        <td colspan="2"><b>0</b></td>
+        <td colspan="2"><b>1</b></td>
+        <td colspan="2"><b>2</b></td>
+        <td colspan="2"><b>3</b></td>
+        <td colspan="2"><b>4</b></td>
+        <td colspan="2"><b>5</b></td>
+        <td colspan="2"><b>6</b></td>
+        <td colspan="2"><b>7</b></td>
+        <td colspan="2"><b>8</b></td>
+        <td colspan="2"><b>9</b></td>
         <td rowspan="5"><img src="https://user-images.githubusercontent.com/38851602/220429877-d7e7e683-92b2-48b2-9339-df6dba56d0a0.PNG" /></td>
     </tr>
     <tr>
