@@ -19,7 +19,7 @@
          <li>Analisi di ammortizzazione (Amortized analysis)</li>
          <li>Heaps e Priority Queue</li>
          <li>Disjoined Sets</li>
-         <li>Hashing</li>
+         <li>Hash Tables</li>
          <li>Binary Search Trees</li>
       </ul>
    </li>
