@@ -14,7 +14,7 @@
    <li>
       <h2>Data structures</h2>
       <ul>
-         <li>Basi di Strutture dati</li>
+         <li>Strutture dati basilari</li>
          <li>Dynamic Arrays</li>
          <li>Analisi di ammortizzazione (Amortized analysis)</li>
          <li>Heaps e Priority Queue</li>
