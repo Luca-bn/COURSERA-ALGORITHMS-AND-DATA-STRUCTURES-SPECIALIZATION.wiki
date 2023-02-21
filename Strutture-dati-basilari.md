@@ -155,4 +155,78 @@ Ci sono molti tipi di alberi, ognuno dei quali ha le sue proprietà e regole. Ad
 <li>Un albero n-ario è un tipo di albero in cui ogni nodo può avere fino a n figli.</li>
 </ul>
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Tree_%28computer_science%29.svg/800px-Tree_%28computer_science%29.svg.png" height="250px"/>
+Di seguito vengono espresse le principali terminologie utilizzate quando si parla di strutture dati ad albero, in riferimento all'immagine sulla sinistra:
+<table>
+    <thead>
+        <tr>
+            <td><b>Albero di riferimento</b></td>
+            <td><b>Terminologia</b></td>
+            <td><b>Esempio</b></td>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan="9"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Tree_%28computer_science%29.svg/800px-Tree_%28computer_science%29.svg.png"/></td>
+            <td><b>Nodo</b>: un elemento dell'albero che contiene un valore e uno o più puntatori ai suoi figli (a
+                seconda del tipo di albero).</td>
+            <td>In questo caso tutti gli elementi dell'albero sono nodi (2, 7, 5, 10 ...)</td>
+        </tr>
+        <tr>
+            <td><b>Radice (root)</b>: la radice è il nodo superiore dell'albero, il punto di partenza da cui inizia l'albero.
+                Ogni albero ha esattamente una radice.</td>
+            <td>In questo caso la root è il numero 2 (l'elemento in rosso)</td>
+        </tr>
+        <tr>
+            <td><b>Figlio (child)</b>: un figlio è un nodo che ha un puntatore che lo collega al suo nodo padre.</td>
+            <td>2, 10 e 6 sono figli di 7, 7 e 5 sono figli di 2 etc.</td>
+        </tr>
+        <tr>
+            <td><b>Genitore (parent)</b>: il genitore di un nodo è il nodo dal quale si origina un arco che lo collega a quel
+                nodo. In altre parole, è il nodo che punta al figlio.</td>
+            <td>discorso inverso dei figli, 7 è il genitore di 2, 10 e 6, 5 è il genitore di 7 etc.</td>
+        </tr>
+        <tr>
+            <td><b>Fratello (sibling)</b>: un fratello è un nodo che ha lo stesso genitore di un altro nodo.</td>
+            <td>In questo caso i nodi 2, 10 e 6 sono fratelli, così come i nodi 5 ed 11</td>
+        </tr>
+        <tr>
+            <td><b>Foglia (leaf)</b>: una foglia è un nodo che non ha figli (ovvero ha un puntatore nullo).</td>
+            <td>In questo caso le foglie sono 2 (in nero), 10, 5, 11 e 4</td>
+        </tr>
+        <tr>
+            <td><b>Livello</b>: il livello di un nodo è la sua distanza dalla radice. Il nodo radice ha livello 0, i
+                suoi figli hanno livello 1, i figli dei figli hanno livello 2 e così via.</td>
+            <td>2 (in rosso) ha livello 0, 7 e 5 livello 1, 2, 10, 6 e 9 livello 2 e 5, 11 e 4 livello 3</td>
+        </tr>
+        <tr>
+            <td><b>Sottoalbero</b>: un sottoalbero è un albero che ha un nodo come radice e tutti i suoi discendenti.
+            </td>
+            <td>ogni nodo all'interno dell'albero è un sottoalbero. 7 è un sottoalbero in cui è lui stesso la root, così come 5, 6 ed anche le foglie (sono sotto alberi con solo la root, cioè se stessi)</td>
+        </tr>
+        <tr>
+            <td><b>Altezza</b>: l'altezza di un albero è la lunghezza del cammino più lungo dalla radice a qualsiasi
+                foglia nell'albero. In altre parole, l'altezza è il numero massimo di livelli di nodi nell'albero.</td>
+            <td>In questo caso, l'altezza dell'albero è 4 (esempio di percorso: 2 -> 5 -> 9 -> 4)</td>
+        </tr>
+    </tbody>
+</table>
+
+<h2>Come attraversare una struttura ad albero:</h2>
+Di seguito vengono riportate le metodologie di percorrenza di una struttura dati ad albero, con il relativo percorso svolto per la casistica in oggetto, in riferimento all'immagine di cui sopra.
+<ul>
+<li>
+<b>Depth-first search (DFS)</b>: la DFS è una tecnica di percorrenza che visita prima i nodi più profondi dell'albero. Esistono tre diverse strategie per effettuare la DFS: pre-order traversal, post-order traversal e in-order traversal (vedi sotto per maggiori dettagli).
+</li><li>
+<b>Breadth-first search (BFS)</b>: la BFS è una tecnica di percorrenza che visita prima tutti i nodi allo stesso livello, partendo dalla radice e proseguendo con i suoi figli, poi passando al livello successivo. La BFS utilizza una coda per mantenere traccia dei nodi da visitare.<br/>
+<b>Path: 2 (root), 7, 5, 2, 10, 6, 9, 5, 11, 4</b>
+</li><li>
+<b>In-order traversal</b>: l'in-order traversal è una tecnica di percorrenza che visita prima il sottoalbero sinistro, poi la radice e infine il sottoalbero destro. L'in-order traversal viene spesso utilizzata per stampare i nodi dell'albero in ordine crescente (o decrescente) di valore.<br/>
+<b>Path: 2, 7, 10, 5, 6, 11, 2 (root), 4, 9, 5</b>
+</li><li>
+<b>Pre-order traversal</b>: la pre-order traversal è una tecnica di percorrenza che visita prima la radice, poi il sottoalbero sinistro e infine il sottoalbero destro. La pre-order traversal viene spesso utilizzata per copiare un albero o per calcolare l'espressione polacca inversa.<br/>
+<b>Path: 2 (root), 7, 2, 10, 6, 5, 11, 5, 9, 4</b>
+</li><li>
+<b>Post-order traversal</b>: la post-order traversal è una tecnica di percorrenza che visita prima il sottoalbero sinistro, poi il sottoalbero destro e infine la radice. La post-order traversal viene spesso utilizzata per eliminare un albero o per calcolare l'espressione polacca inversa.<br/>
+<b>Path: 2, 10, 5, 11, 6, 7, 4, 9, 5, 2 (root)</b>
+</li>
+</ul>
