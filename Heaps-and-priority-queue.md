@@ -2,7 +2,6 @@
     <thead>
         <tr>
             <td colspan="22"><b>Rappresentazione Max-heap utilizzando un array di dimensione 10</b></td>
-            <td><b>Rappresentazione ad albero</b></td>
         </tr>
     </thead>
     <tr>
@@ -17,7 +16,6 @@
         <td colspan="2">7</td>
         <td colspan="2">8</td>
         <td colspan="2">9</td>
-        <td rowspan="4"><img src="https://user-images.githubusercontent.com/38851602/220427291-2cea8f33-5204-4f47-92ed-14f4554ec647.PNG"/></td>
     </tr>
     <tr>
         <td colspan="2"><b>Valore in array</b></td>
