@@ -212,7 +212,7 @@ Di seguito vengono espresse le principali terminologie utilizzate quando si parl
 </table>
 
 <h2>Come attraversare una struttura ad albero:</h2>
-Di seguito vengono riportate le metodologie di percorrenza di una struttura dati ad albero, con il relativo percorso svolto per la casistica in oggetto, in riferimento all'immagine di cui sopra.
+Di seguito vengono riportate le metodologie di percorrenza di una struttura dati ad albero, con il relativo percorso svolto per la casistica in oggetto, in riferimento all'immagine di cui sopra.<br/><br/>
 <ul>
 <li>
 <b>Depth-first search (DFS)</b>: la DFS è una tecnica di percorrenza che visita prima i nodi più profondi dell'albero. Esistono tre diverse strategie per effettuare la DFS: pre-order traversal, post-order traversal e in-order traversal (vedi sotto per maggiori dettagli).
