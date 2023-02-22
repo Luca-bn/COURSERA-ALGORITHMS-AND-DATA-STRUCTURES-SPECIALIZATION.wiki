@@ -152,3 +152,83 @@ Il metodo <b>"heapify up"</b> viene utilizzato quando viene effettuato un inseri
 Il metodo <b>"heapify down"</b> viene utilizzato quando viene effettuata la rimozione dell'elemento di massima priorità (o di minima priorità, a seconda della politica di priorità). In pratica, l'algoritmo rimuove l'elemento radice e lo sostituisce con l'ultimo elemento nell'heap. Successivamente, confronta il nuovo elemento radice con i suoi figli e, se necessario, lo scambia con il figlio più grande (o più piccolo, a seconda della politica di priorità). Questo processo viene ripetuto finché l'elemento non si trova in una posizione corretta rispetto ai suoi figli.
 
 In entrambi i casi, il processo di "heapify" richiede un tempo di esecuzione proporzionale all'altezza dell'heap, che è <b>O(log n)</b>, dove n è il numero di elementi nell'heap. Questo è ciò che garantisce l'efficienza dell'implementazione di heap per le operazioni di inserimento e rimozione dell'elemento di massima (o minima) priorità.
+
+<h2>Implementazione</h2>
+<ol>
+<li>
+<b>Definire la classe "HeapPriorityQueue"</b> che rappresenterà la nostra coda di priorità basata su heap. Questa classe dovrà contenere almeno un array "heap" che rappresenta il nostro heap.
+</li>
+<li>
+<b>Definire il metodo "size"</b> per restituire la dimensione corrente della coda di priorità, che sarà uguale alla lunghezza dell'array "heap".
+</li>
+<li>
+<b>Definire il metodo "isEmpty"</b> per controllare se la coda di priorità è vuota. Ciò avverrà quando la dimensione della coda è uguale a zero.
+</li>
+<li>
+<b>Definire il metodo "insert"</b> per inserire un nuovo elemento nella coda di priorità. Inseriremo l'elemento all'ultimo posto dell'array "heap", poi richiameremo il metodo "heapifyUp" per assicurarci che il nuovo elemento venga posizionato correttamente nell'heap.
+</li>
+<li>
+<b>Definire il metodo "heapifyUp"</b> per sistemare un elemento nel suo posto giusto nell'heap dopo che è stato inserito. Il metodo confronta l'elemento appena inserito con il suo genitore (se esiste) e li scambia se necessario, finché l'elemento non raggiunge la sua posizione corretta nell'heap.
+</li>
+<li>
+<b>Definire il metodo "remove"</b> per rimuovere e restituire l'elemento con la priorità più alta nella coda di priorità. Per far ciò, sostituiremo l'elemento nella radice dell'heap con l'ultimo elemento, poi richiameremo il metodo "heapifyDown" per posizionare il nuovo elemento nella sua posizione corretta nell'heap.
+</li>
+<li>
+<b>Definire il metodo "heapifyDown"</b> per posizionare un elemento nella sua posizione corretta nell'heap dopo che l'elemento nella radice dell'heap è stato rimosso. Il metodo confronta l'elemento appena posizionato con i suoi figli (se esistono) e li scambia se necessario, finché l'elemento non raggiunge la sua posizione corretta nell'heap.
+</li>
+<li>
+<b>Definire il metodo "peek"</b> per restituire l'elemento con la priorità più alta senza rimuoverlo dalla coda di priorità. Ciò corrisponde all'elemento nella radice dell'heap.
+</li>
+<li>
+<b>Implementare il costruttore della classe "HeapPriorityQueue"</b>, che inizializza l'array "heap" con una certa dimensione e la dimensione corrente della coda di priorità con zero.
+</li>
+</ol>
+
+<h2>Pseudocodice</h2>
+    
+    Class HeapPriorityQueue:
+       Array heap
+       Integer currentSize
+    
+    Method size():
+        Return currentSize
+    
+    Method isEmpty():
+        Return currentSize == 0
+    
+    Method insert(element):
+        heap[currentSize] = element
+        currentSize += 1
+        heapifyUp(currentSize - 1)
+    
+    Method heapifyUp(index):
+        parentIndex = (index - 1) / 2
+        if index > 0 and heap[index] > heap[parentIndex]:
+            Swap heap[index] with heap[parentIndex]
+            heapifyUp(parentIndex)
+    
+    Method remove():
+        highestPriority = heap[0]
+        heap[0] = heap[currentSize - 1]
+        currentSize -= 1
+        heapifyDown(0)
+        Return highestPriority
+    
+    Method heapifyDown(index):
+        leftChildIndex = 2 * index + 1
+        rightChildIndex = 2 * index + 2
+        largestIndex = index
+        if leftChildIndex < currentSize and heap[leftChildIndex] > heap[largestIndex]:
+            largestIndex = leftChildIndex
+        if rightChildIndex < currentSize and heap[rightChildIndex] > heap[largestIndex]:
+            largestIndex = rightChildIndex
+        if largestIndex != index:
+            Swap heap[index] with heap[largestIndex]
+            heapifyDown(largestIndex)
+    
+    Method peek():
+        Return heap[0]
+    
+    Constructor(size):
+        heap = new Array(size)
+        currentSize = 0
