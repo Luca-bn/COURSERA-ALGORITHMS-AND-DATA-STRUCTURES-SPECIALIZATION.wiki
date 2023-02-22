@@ -18,7 +18,7 @@
          <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/_new">Dynamic Arrays</a></li>
          <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Analisi-di-ammortizzazione-(Amortized-analysis)">Analisi di ammortizzazione (Amortized analysis)</a></li>
          <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Heaps-and-priority-queue">Heaps e Priority Queue</a></li>
-         <li>Disjoined Sets</li>
+         <li><a href="https://github.com/Luca-bn/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Disjoined-Sets">Disjoined Sets</a></li>
          <li>Hash Tables</li>
          <li>Binary Search Trees</li>
       </ul>
