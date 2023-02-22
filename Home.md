@@ -15,7 +15,7 @@
       <h2>Data structures</h2>
       <ul>
          <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Strutture-dati-basilari">Strutture dati basilari</a></li>
-         <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/_new">Dynamic Arrays</a></li>
+         <li><a href="https://github.com/Luca-bn/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Dynamic-Arrays">Dynamic Arrays</a></li>
          <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Analisi-di-ammortizzazione-(Amortized-analysis)">Analisi di ammortizzazione (Amortized analysis)</a></li>
          <li><a href="https://github.com/LucaBuono/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Heaps-and-priority-queue">Heaps e Priority Queue</a></li>
          <li><a href="https://github.com/Luca-bn/COURSERA-ALGORITHMS-AND-DATA-STRUCTURES-SPECIALIZATION/wiki/Disjoined-Sets">Disjoined Sets</a></li>
