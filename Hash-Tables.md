@@ -182,3 +182,169 @@ Uno degli aspetti cruciali quindi durante l'implementazione di una hash table, �
         bilanciato.
     </li>
 </ul>
+
+<h2>Load factor e ridimensionamento Hash Table</h2>
+Il load factor e il ridimensionamento sono due aspetti importanti di una tabella di hash per garantire una buona efficienza e una gestione adeguata della memoria.
+<br/><br/>
+Il load factor è il rapporto tra il numero di elementi presenti nella tabella e la dimensione della tabella. In altre parole, il load factor indica quanto "piena" è la tabella. Un load factor troppo elevato può portare a collisioni frequenti e quindi a una diminuzione delle prestazioni dell'algoritmo di hash. In genere, si cerca di mantenere il load factor al di sotto di una soglia prefissata, ad esempio 0.75.
+<br/><br/>
+Quando il load factor supera la soglia prefissata, si attiva il processo di ridimensionamento della tabella. In genere, la dimensione della tabella viene raddoppiata (o aumentata di una quantità fissa) e tutti gli elementi vengono ricollocati nella nuova tabella in base alla loro nuova posizione calcolata con la nuova funzione di hash. Questo processo di ridimensionamento può richiedere un'allocazione di memoria aggiuntiva e un tempo di esecuzione considerevole, ma è necessario per mantenere le prestazioni dell'algoritmo di hash.
+<br/><br/>
+La scelta della dimensione iniziale e della soglia del load factor dipende dalle esigenze specifiche dell'applicazione. Una dimensione troppo piccola può causare un aumento delle collisioni, mentre una dimensione troppo grande può comportare uno spreco di memoria. Inoltre, la soglia del load factor deve essere scelta in modo da evitare frequenti ridimensionamenti, ma senza superare il valore massimo accettabile per il load factor. In generale, il processo di scelta della dimensione iniziale e della soglia del load factor è un compromesso tra le prestazioni dell'algoritmo di hash e la gestione efficiente della memoria.
+
+<h2>Esempio di implementazione</h2>
+<p>Ecco una possibile implementazione passo-passo di una tabella di hash che supporta l'aggiunta, la
+    ricerca, la rimozione degli elementi, nonché la logica del load factor e ridimensionamento.</p>
+<ol>
+    <li>Definire una classe <code>HashTable</code> che rappresenti la tabella di hash e contenga i seguenti
+        attributi:</li>
+</ol>
+<ul>
+    <li><code>table</code>: un array che rappresenta la tabella di hash;</li>
+    <li><code>size</code>: la dimensione iniziale della tabella;</li>
+    <li><code>count</code>: il numero di elementi presenti nella tabella;</li>
+    <li><code>load_factor</code>: la soglia del load factor;</li>
+    <li><code>hash_function</code>: la funzione di hash che associa una chiave ad un indice della tabella.</li>
+</ul>
+<ol start="2">
+    <li>
+        <p>Definire la funzione di hash <code>hash_function</code> che riceve in input una chiave e restituisce un
+            intero rappresentante l'indice della tabella di hash.</p>
+    </li>
+    <li>
+        <p>Implementare il metodo <code>put(key, value)</code> che riceve in input una chiave e un valore e
+            inserisce l'elemento nella tabella di hash.</p>
+    </li>
+</ol>
+<ul>
+    <li>Verificare se la tabella ha raggiunto il load factor massimo, se sì, effettuare il ridimensionamento.</li>
+    <li>Calcolare l'indice della tabella di hash tramite la funzione di hash.</li>
+    <li>Gestire le collisioni tramite una delle tecniche di gestione delle collisioni descritte in precedenza.</li>
+    <li>Inserire l'elemento nella posizione calcolata e incrementare il contatore di elementi presenti nella
+        tabella.</li>
+</ul>
+<ol start="4">
+    <li>Implementare il metodo <code>get(key)</code> che riceve in input una chiave e restituisce il valore
+        associato alla chiave, se presente nella tabella di hash.</li>
+</ol>
+<ul>
+    <li>Calcolare l'indice della tabella di hash tramite la funzione di hash.</li>
+    <li>Verificare se l'elemento cercato si trova nella posizione calcolata o in una delle posizioni gestite dalle
+        tecniche di gestione delle collisioni.</li>
+    <li>Restituire il valore associato alla chiave, se presente.</li>
+</ul>
+<ol start="5">
+    <li>Implementare il metodo <code>remove(key)</code> che rimuove l'elemento con la chiave specificata dalla
+        tabella di hash.</li>
+</ol>
+<ul>
+    <li>Calcolare l'indice della tabella di hash tramite la funzione di hash.</li>
+    <li>Verificare se l'elemento cercato si trova nella posizione calcolata o in una delle posizioni gestite dalle
+        tecniche di gestione delle collisioni.</li>
+    <li>Rimuovere l'elemento e decrementare il contatore di elementi presenti nella tabella.</li>
+</ul>
+<ol start="6">
+    <li>Implementare la logica del load factor e del ridimensionamento:</li>
+</ol>
+<ul>
+    <li>Verificare se il load factor supera la soglia prefissata.</li>
+    <li>In tal caso, raddoppiare la dimensione della tabella (o aumentarla di una quantità fissa).</li>
+    <li>Creare una nuova tabella di hash con la nuova dimensione e ri-collocare tutti gli elementi nella nuova
+        tabella, calcolando le nuove posizioni tramite la funzione di hash.</li>
+    <li>Aggiornare il riferimento alla nuova tabella e ripetere la verifica del load factor ad ogni operazione di
+        inserimento.</li>
+</ul>
+
+<h2>Pseudocodice</h2>
+
+    # Definizione delle prorpietà utilizzate
+    int size; # dimensione della tabella
+    int count; # elementi presenti all'interno
+    float loadFactor; # percentuale di carico oltre la quale ridimensionare la tabella
+    HashFunction<K> hashFunction; # funzione di hashing che restituisce un intero a partire da una chiave
+    Entry<K, V>[] table; # array di coppie chiave (K), valore (V)
+
+
+    # classe rappresentate un'entry della mappa 
+    # (ha un puntamento verso l'entry successiva per gestire le collisioni)
+    class Entry<K, V>
+        K key;
+        V value;
+        Entry<K, V> next;
+
+    
+
+    # Metodo di inserimento di una nuova coppia chiave valore
+    put(K key, V value)
+        # Verifica il load factor
+        if ((float) count / size > loadFactor)
+            resizeTable();
+        hash = hashFunction.hash(key);
+        index = hash % size; # recupera l'indice in tabella a partire dall'hash
+        Entry<K, V> entry = table[index];
+
+        # verifica la catena di entry con lo stesso hash
+        while (entry != null)
+            # se è già presente questa chiave, aggiorno il valore e ritorno
+            if (entry.key == key)
+                entry.value = value;
+                return;
+            entry = entry.next;
+
+        # se non è presente questa chiave, creo una nuova entry alla quale concateno le altre entry con hash uguale
+        entry = new Entry<>(key, value, table[index]);
+        table[index] = entry;
+        count++;
+
+
+    # metodo per recuperare un valore a partire dalla chiave
+    V get(K key)
+        int hash = hashFunction.hash(key);
+        int index = hash % size;
+        Entry<K, V> entry = table[index];
+        # cerca tra tutte le entry con lo stesso hash quella che ha la chiave indicata
+        while (entry != null)
+            if (entry.key == key)
+                return entry.value;
+            entry = entry.next;
+        return null;
+
+
+    # metodo per la rimozione
+    remove(K key)
+        int hash = hashFunction.hash(key);
+        int index = hash % size;
+        Entry<K, V> prev = null;
+        Entry<K, V> curr = table[index];
+        # cerca tra tutte le entry con lo stesso hash la chiave in input, se la trova, la rimuove e riconnette la catena
+        while (curr != null)
+            if (curr.key == key)
+                if (prev == null)
+                    table[index] = curr.next;
+                else
+                    prev.next = curr.next;
+                count--;
+                return;
+            prev = curr;
+            curr = curr.next;
+
+
+    # metodo per il ridimensionamento della tabella di hash
+    resizeTable()
+        # in questo esempio, ogni volta raddoppia le dimensioni della tabella
+        int newSize = size * 2;
+        Entry<K, V>[] newTable = new Entry[newSize];
+        
+        # inserisce tutte le entry dalla vecchia tabella in quella nuova
+        for (Entry<K, V> entry : table)
+            while (entry != null)
+                int hash = hashFunction.hash(entry.key);
+                int index = hash % newSize;
+                Entry<K, V> newEntry = newTable[index];
+                # le entry vengono reinserite all'indice corrispondente della nuova tabella
+                newTable[index] = new Entry<>(entry.key, entry.value, newEntry);
+                entry = entry.next;
+        
+        # aggiorna tabella e dimensioni
+        size = newSize;
+        table = newTable;
